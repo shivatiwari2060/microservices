@@ -1,0 +1,1093 @@
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:09:58.048Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:09:58.051Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-rgv4AsWtXBbDxJKg9sHvbg","service":"search-service","timestamp":"2025-08-17T15:09:58.068Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:09:58.068Z"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1055483728,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1055483727,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1055483630,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1055483728,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1055483727,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1055483630,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"search-service","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1165:11)\n    at NativeConnection.openUri (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1096:11)","timestamp":"2025-08-17T15:10:28.019Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:10:52.019Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:10:52.023Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-D5gfby4tm5FVNrOTG3sHMA","service":"search-service","timestamp":"2025-08-17T15:10:52.028Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:10:52.029Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:10:52.631Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:16:56.641Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:16:56.649Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-I4LgoxuQwOucMeMK5PFoSg","service":"search-service","timestamp":"2025-08-17T15:16:56.655Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:16:56.656Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:16:57.221Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:20:24.705Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:20:24.708Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-hbZ01JD2jolCYe03due10g","service":"search-service","timestamp":"2025-08-17T15:20:24.718Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:20:24.718Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:20:25.271Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:20:26.415Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:20:26.418Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-sFLu7N7ikpOfT1smF3PKtA","service":"search-service","timestamp":"2025-08-17T15:20:26.423Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:20:26.423Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:20:26.965Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:20:27.371Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:20:27.373Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-4udTPZbCwAdE8SLLYyQM-w","service":"search-service","timestamp":"2025-08-17T15:20:27.379Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:20:27.380Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:20:27.926Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:20:29.505Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:20:29.508Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-bL3bOrYTEQA6lIgtGc8GLg","service":"search-service","timestamp":"2025-08-17T15:20:29.514Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:20:29.514Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:20:30.085Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:22.573Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:34:22.581Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-S8fzAfrJUsGXXP5k7JbSaw","service":"search-service","timestamp":"2025-08-17T15:34:22.588Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:34:22.588Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:34:23.214Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:27.512Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:34:27.514Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-RVgSnoP9ODMb56cUYiiaIQ","service":"search-service","timestamp":"2025-08-17T15:34:27.518Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:34:27.518Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:34:28.089Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:29.360Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:34:29.362Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-3nQVuP6PZAoldKLTsaKvAA","service":"search-service","timestamp":"2025-08-17T15:34:29.371Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:34:29.371Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-fN3tanA4zv1ZRhO95kuP4g","service":"search-service","timestamp":"2025-08-17T15:34:29.372Z"}
+{"level":"info","message":"Subscribed to event:undefined","service":"search-service","timestamp":"2025-08-17T15:34:29.372Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:34:29.900Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:31.569Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:34:31.571Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Myf0CoyjeD3LJYOeDWq6ZA","service":"search-service","timestamp":"2025-08-17T15:34:31.577Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:34:31.577Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-1H51TSWVH9Lbe3YSnJjRnQ","service":"search-service","timestamp":"2025-08-17T15:34:31.579Z"}
+{"level":"info","message":"Subscribed to event:post","service":"search-service","timestamp":"2025-08-17T15:34:31.579Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:34:32.215Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:35.462Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:34:35.465Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-JuY8iNgUC4UVg84FY0JP0w","service":"search-service","timestamp":"2025-08-17T15:34:35.472Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:34:35.472Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-PS892clAld0A39xnMDP_vA","service":"search-service","timestamp":"2025-08-17T15:34:35.473Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:34:35.473Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:34:36.040Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:37.292Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:34:37.296Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-LW4-44gsqJv-pPRHfjdtyw","service":"search-service","timestamp":"2025-08-17T15:34:37.302Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:34:37.303Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-baPu_iT19UMu0Ee6bx5n6A","service":"search-service","timestamp":"2025-08-17T15:34:37.304Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:34:37.304Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:34:37.856Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:42.072Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:44.385Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:34:55.552Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:35:18.835Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:35:22.867Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:35:24.482Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:35:27.073Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:35:32.770Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:35:37.850Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:35:53.931Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:35:53.934Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-vyUemvUwlBqjnhtqmY8t-w","service":"search-service","timestamp":"2025-08-17T15:35:53.947Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:35:53.947Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-cP39ERoK_P9qbguXeXaWaQ","service":"search-service","timestamp":"2025-08-17T15:35:53.948Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:35:53.948Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:35:54.535Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:43:04.188Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:43:04.191Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-u1BW-yte8usCeZOrmZ8eJQ","service":"search-service","timestamp":"2025-08-17T15:43:04.200Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:43:04.200Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-bNuuvdP-J63qNv3qjrpkBw","service":"search-service","timestamp":"2025-08-17T15:43:04.201Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:43:04.202Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:43:04.748Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:43:59.383Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:43:59.386Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-qgo-BfEYEnu9V4QOBcNNUA","service":"search-service","timestamp":"2025-08-17T15:43:59.393Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:43:59.393Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-3ojGqlwGOSUyBF0B8NINSw","service":"search-service","timestamp":"2025-08-17T15:43:59.394Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:43:59.394Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:44:00.046Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?=second","service":"search-service","timestamp":"2025-08-17T15:49:26.042Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:49:26.042Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:49:26.344Z"}
+{"level":"warn","message":"Empty search query received","service":"search-service","timestamp":"2025-08-17T15:49:26.345Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:52:30.720Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:52:30.726Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-_M_RVbzAPixjY893GkppyA","service":"search-service","timestamp":"2025-08-17T15:52:30.733Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:52:30.733Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-7hrigYKjTLof0MKAkAE8hg","service":"search-service","timestamp":"2025-08-17T15:52:30.734Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:52:30.734Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?=second%20","service":"search-service","timestamp":"2025-08-17T15:52:30.796Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:52:30.797Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:52:31.338Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:52:31.347Z"}
+{"level":"error","message":"Error in searchPostController: Invalid sort value: { score: [object Object] }","service":"search-service","stack":"TypeError: Invalid sort value: { score: [object Object] }\n    at _handleSortValue (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/query.js:3134:9)\n    at Query.sort (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/query.js:3103:19)\n    at searchPostController (/Users/shivaprasadtiwari/Desktop/microservice/search-service/src/controllers/search-controller.js:24:8)\n    at Layer.handleRequest (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/layer.js:152:17)\n    at /Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/index.js:295:15\n    at processParams (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/index.js:582:12)","timestamp":"2025-08-17T15:52:31.349Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:53:13.971Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:53:13.973Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-qZhogPBgJyz2KNwaZK3iPw","service":"search-service","timestamp":"2025-08-17T15:53:13.981Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:53:13.981Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-YBEr5MsOrz1iCWrhiwQI9g","service":"search-service","timestamp":"2025-08-17T15:53:13.982Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:53:13.982Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:53:14.532Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:53:16.409Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:53:16.412Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-wSsQGSdz3z2g6YNGxExlfQ","service":"search-service","timestamp":"2025-08-17T15:53:16.418Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:53:16.419Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-qjYh_wlPv8e4U_2P8_WbAw","service":"search-service","timestamp":"2025-08-17T15:53:16.420Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:53:16.420Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:53:16.989Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?=second%20","service":"search-service","timestamp":"2025-08-17T15:53:18.720Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:53:18.721Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:53:19.012Z"}
+{"level":"error","message":"Error in searchPostController: Invalid sort value: { score: [object Object] }","service":"search-service","stack":"TypeError: Invalid sort value: { score: [object Object] }\n    at _handleSortValue (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/query.js:3134:9)\n    at Query.sort (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/query.js:3103:19)\n    at searchPostController (/Users/shivaprasadtiwari/Desktop/microservice/search-service/src/controllers/search-controller.js:24:8)\n    at Layer.handleRequest (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/lib/layer.js:152:17)\n    at /Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/index.js:295:15\n    at processParams (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/router/index.js:582:12)","timestamp":"2025-08-17T15:53:19.017Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:54:04.226Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:54:04.229Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-6jB0katT_TuLTFSQvdiw-g","service":"search-service","timestamp":"2025-08-17T15:54:04.238Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:54:04.238Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-H2OixsCQi03SUCLyawvf_Q","service":"search-service","timestamp":"2025-08-17T15:54:04.239Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:54:04.239Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:54:04.596Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:54:04.599Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-uRCCNdhO81beJojn_MGmkw","service":"search-service","timestamp":"2025-08-17T15:54:04.606Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:54:04.606Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-9w3dxOC4pXEuESFLowc9nw","service":"search-service","timestamp":"2025-08-17T15:54:04.607Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:54:04.607Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:54:05.179Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?=second%20","service":"search-service","timestamp":"2025-08-17T15:54:09.218Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:54:09.219Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:54:09.517Z"}
+{"$clusterTime":{"clusterTime":{"$timestamp":"7539583370347413513"},"signature":{"hash":"XvnvSb70wohtYa6V13SUIgM/Ml4=","keyId":{"high":1747672565,"low":1,"unsigned":false}}},"code":14,"codeName":"TypeMismatch","errorLabelSet":{},"errorResponse":{"$clusterTime":{"clusterTime":{"$timestamp":"7539583370347413513"},"signature":{"hash":"XvnvSb70wohtYa6V13SUIgM/Ml4=","keyId":{"high":1747672565,"low":1,"unsigned":false}}},"code":14,"codeName":"TypeMismatch","errmsg":"\"$search\" had the wrong type. Expected string, found null","ok":0,"operationTime":{"$timestamp":"7539583370347413513"}},"level":"error","message":"Error in searchPostController: \"$search\" had the wrong type. Expected string, found null","ok":0,"operationTime":{"$timestamp":"7539583370347413513"},"service":"search-service","stack":"MongoServerError: \"$search\" had the wrong type. Expected string, found null\n    at Connection.sendCommand (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/cmap/connection.js:305:27)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Connection.command (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/cmap/connection.js:333:26)\n    at async Server.command (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/sdam/server.js:171:29)\n    at async FindOperation.execute (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/operations/find.js:36:16)\n    at async tryOperation (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/operations/execute_operation.js:207:20)\n    at async executeOperation (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/operations/execute_operation.js:75:16)\n    at async FindCursor._initialize (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/cursor/find_cursor.js:61:26)\n    at async FindCursor.cursorInit (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:632:27)\n    at async FindCursor.fetchBatch (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongodb/lib/cursor/abstract_cursor.js:666:13)","timestamp":"2025-08-17T15:54:09.578Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T15:55:34.983Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T15:55:34.986Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ZeMd5zCxa-rJ5l0kduJp3w","service":"search-service","timestamp":"2025-08-17T15:55:34.993Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T15:55:34.993Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-lhOXFdEG8CA-P5TgcWQQmQ","service":"search-service","timestamp":"2025-08-17T15:55:34.995Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T15:55:34.995Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T15:55:35.547Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?=second%20","service":"search-service","timestamp":"2025-08-17T15:55:36.416Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:55:36.417Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:55:36.708Z"}
+{"level":"warn","message":"Empty search query received","service":"search-service","timestamp":"2025-08-17T15:55:36.709Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=second%20","service":"search-service","timestamp":"2025-08-17T15:56:31.917Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:56:31.918Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:56:32.202Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=first%20","service":"search-service","timestamp":"2025-08-17T15:56:39.932Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:56:39.932Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:56:40.215Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=third%20","service":"search-service","timestamp":"2025-08-17T15:56:45.913Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:56:45.913Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:56:46.196Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fourth%20","service":"search-service","timestamp":"2025-08-17T15:56:53.444Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:56:53.444Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:56:53.725Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T15:56:59.365Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T15:56:59.365Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T15:56:59.643Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:11:24.125Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:11:24.133Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-S2CH9hmecL3znMq3UZuZSA","service":"search-service","timestamp":"2025-08-17T16:11:24.139Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:11:24.139Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-5jWyrRyHbRarZNeOQXyJqg","service":"search-service","timestamp":"2025-08-17T16:11:24.140Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:11:24.140Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:11:24.795Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:11:56.272Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:11:56.275Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-vDgFgvd_16jvl5InFfz4Ww","service":"search-service","timestamp":"2025-08-17T16:11:56.282Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:11:56.282Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-uklYr1ebYSuhOTbs7MNqXA","service":"search-service","timestamp":"2025-08-17T16:11:56.283Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:11:56.283Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:11:56.820Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:11:58.997Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:11:59.000Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-HPQXSc7TgCF3zmPHFZuNYg","service":"search-service","timestamp":"2025-08-17T16:11:59.007Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:11:59.008Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-c2BXQa_g3J7tXhOU0IJ-pQ","service":"search-service","timestamp":"2025-08-17T16:11:59.009Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:11:59.009Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:11:59.478Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:09.378Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:09.380Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-z5E7kNN67lNBL0Ci0lwdZg","service":"search-service","timestamp":"2025-08-17T16:12:09.395Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:09.397Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-k-HY_OTkSzWTbGdoYgeomg","service":"search-service","timestamp":"2025-08-17T16:12:09.398Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:09.399Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:12:09.916Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:10.703Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:10.705Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Fct2LydPeFNUHDp7N4utQg","service":"search-service","timestamp":"2025-08-17T16:12:10.712Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:10.712Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-RsgrEA7L5s5oGjQRSLYILQ","service":"search-service","timestamp":"2025-08-17T16:12:10.713Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:10.713Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:12:11.392Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:11.933Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:11.935Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Bsiu3mAaD0ZZuzYN_G_ZLA","service":"search-service","timestamp":"2025-08-17T16:12:11.941Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:11.941Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-mkaxzyyLdhyRFqhdXNFPzg","service":"search-service","timestamp":"2025-08-17T16:12:11.942Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:11.942Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:12:12.552Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:17.858Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:17.860Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Il3pnrhMZQvcsHZyQrWM0g","service":"search-service","timestamp":"2025-08-17T16:12:17.867Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:17.868Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-YhlcC3P7CUW6Fj7d5MSUWQ","service":"search-service","timestamp":"2025-08-17T16:12:17.869Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:17.869Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:12:18.371Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:43.351Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:43.354Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-js3vC_N4G4snD52P3KfgVg","service":"search-service","timestamp":"2025-08-17T16:12:43.366Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:43.367Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-PgSlhqPTQncpMJ3xX-XEvA","service":"search-service","timestamp":"2025-08-17T16:12:43.368Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:43.368Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:43.645Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:43.647Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Z78ElJdTnlIctatZ4X0Sgw","service":"search-service","timestamp":"2025-08-17T16:12:43.653Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:43.653Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KAT-dZTlrmEsE25zYf2dvg","service":"search-service","timestamp":"2025-08-17T16:12:43.654Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:43.654Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:12:44.342Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:51.293Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:51.295Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-wg8jI1YPkzrzvFBKE8klzA","service":"search-service","timestamp":"2025-08-17T16:12:51.302Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:51.303Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-uRcFKsoYC-_KSpu5MkP15w","service":"search-service","timestamp":"2025-08-17T16:12:51.303Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:51.304Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:12:51.859Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:12:53.769Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:12:53.771Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Cn5aFDVYlSOegCYym3ZEwg","service":"search-service","timestamp":"2025-08-17T16:12:53.777Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:12:53.777Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-iHB_yJzvQXfYgQU60a1tjA","service":"search-service","timestamp":"2025-08-17T16:12:53.778Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:12:53.778Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:12:54.299Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:14:37.499Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:14:37.501Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-EkzTVXhUqYTrkCl9wSQ3Xw","service":"search-service","timestamp":"2025-08-17T16:14:37.508Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:14:37.508Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-DMPX1vUQqyBa-YGnauuvuw","service":"search-service","timestamp":"2025-08-17T16:14:37.509Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:14:37.509Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:14:38.087Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:14:45.630Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:14:45.632Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-74jOHkd6OwnOhzUjfa3YYg","service":"search-service","timestamp":"2025-08-17T16:14:45.640Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:14:45.641Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-p3P5McJ9rO08tWFl1togyQ","service":"search-service","timestamp":"2025-08-17T16:14:45.642Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:14:45.642Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:14:46.152Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:14:50.338Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:14:50.340Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-_7nd14F9q9zuPBxUbIYgjA","service":"search-service","timestamp":"2025-08-17T16:14:50.346Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:14:50.346Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-tbJ6MjP9md5VOUzHuf5ntQ","service":"search-service","timestamp":"2025-08-17T16:14:50.347Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:14:50.347Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:14:50.875Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:00.779Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:00.781Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-pqBMJpkB2U_7U-cdHblo6w","service":"search-service","timestamp":"2025-08-17T16:15:00.789Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:00.789Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-wZzyQBiwGoGqiePfCohbsQ","service":"search-service","timestamp":"2025-08-17T16:15:00.790Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:00.790Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:01.334Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:03.387Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:03.390Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-V8G03rYh-LI7gzCFLa3Hxw","service":"search-service","timestamp":"2025-08-17T16:15:03.395Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:03.395Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Vu_oWmuScA2rkibrgtibcg","service":"search-service","timestamp":"2025-08-17T16:15:03.396Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:03.396Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:03.932Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:06.754Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:06.756Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen--LgtpxTVAVqoVdG-L8cnbA","service":"search-service","timestamp":"2025-08-17T16:15:06.764Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:06.765Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-NnTflyu-EgQRrxB0A7E9OA","service":"search-service","timestamp":"2025-08-17T16:15:06.766Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:06.766Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:07.290Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:10.126Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:10.128Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-RSn7kf17oowojVNbE-PK7Q","service":"search-service","timestamp":"2025-08-17T16:15:10.134Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:10.134Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-WG3KC7iqXxxBZdUatlJ38g","service":"search-service","timestamp":"2025-08-17T16:15:10.135Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:10.135Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:10.639Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:16.075Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:16.077Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-40dIulFdRGlTaP01AOngbg","service":"search-service","timestamp":"2025-08-17T16:15:16.083Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:16.084Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen--tPKQlQPofibLeBZ9OouPQ","service":"search-service","timestamp":"2025-08-17T16:15:16.085Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:16.085Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:16.610Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:18.844Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:18.846Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-4PVKl9-EE4RTZFQnLBGRQg","service":"search-service","timestamp":"2025-08-17T16:15:18.854Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:18.854Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-WRTJMCxeqG3ORrOVp5GVEg","service":"search-service","timestamp":"2025-08-17T16:15:18.855Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:18.855Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:19.394Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:23.101Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:23.103Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-PsAaLD4BePGmGnW0bIzybQ","service":"search-service","timestamp":"2025-08-17T16:15:23.109Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:23.109Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-oYGBOIlZSttyJZ2hbKax0w","service":"search-service","timestamp":"2025-08-17T16:15:23.110Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:23.110Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:23.618Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:30.125Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:30.127Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-vjTfkbW1nhms0oIXROVanA","service":"search-service","timestamp":"2025-08-17T16:15:30.133Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:30.134Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KZTORYnwbSgcccXULjB66Q","service":"search-service","timestamp":"2025-08-17T16:15:30.135Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:30.135Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:30.721Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:35.700Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:35.702Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-xac0EfE65zUZKoBOWvNktA","service":"search-service","timestamp":"2025-08-17T16:15:35.708Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:35.709Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-jc-r7HCeD2zpnSa0gmJuhg","service":"search-service","timestamp":"2025-08-17T16:15:35.710Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:35.710Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:36.204Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:36.915Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:36.917Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-7pJKyCj1X__eWdOgagrK4w","service":"search-service","timestamp":"2025-08-17T16:15:36.925Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:36.925Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-l8V3qXJ53Hu0LFgVPagitg","service":"search-service","timestamp":"2025-08-17T16:15:36.926Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:36.927Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:37.412Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:38.438Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:38.440Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-sgDQwdD8MAniegOxR7dIRA","service":"search-service","timestamp":"2025-08-17T16:15:38.447Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:38.447Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen--BWDeUAsoASWb8qLdQH1rw","service":"search-service","timestamp":"2025-08-17T16:15:38.448Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:38.448Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:38.957Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:45.128Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:45.130Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-eWFirEa-5sEY0ER7MzojUQ","service":"search-service","timestamp":"2025-08-17T16:15:45.138Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:45.139Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-SibGXnJKa0KZA_XMvlGjig","service":"search-service","timestamp":"2025-08-17T16:15:45.139Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:45.140Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:45.672Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:49.916Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:49.919Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Xjneismqln8C1LfLpMXPQA","service":"search-service","timestamp":"2025-08-17T16:15:49.925Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:49.926Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-RP7qUJN17CPRUTpAICxykw","service":"search-service","timestamp":"2025-08-17T16:15:49.926Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:49.927Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:50.452Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:51.765Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:51.767Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Vsbr_n9CFRiDx3o1MGP0uw","service":"search-service","timestamp":"2025-08-17T16:15:51.775Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:51.775Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-WwEAEhsBBvgMYxGlxWVnZw","service":"search-service","timestamp":"2025-08-17T16:15:51.776Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:51.776Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:52.292Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:15:54.481Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:15:54.483Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-wnt7uWO-Yc7HfErPTUb20g","service":"search-service","timestamp":"2025-08-17T16:15:54.488Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:15:54.488Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ALnu0aMJSfFQ3X5_LrBNnA","service":"search-service","timestamp":"2025-08-17T16:15:54.489Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:15:54.490Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:15:55.038Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:00.377Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:00.379Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-thI7pdXqKGdom5I6_eBRtw","service":"search-service","timestamp":"2025-08-17T16:16:00.387Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:00.387Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ZN0b-CHqREAlyhPN6DkCuQ","service":"search-service","timestamp":"2025-08-17T16:16:00.388Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:00.388Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:00.946Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:02.360Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:02.362Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-LrRIS8FhLL5P-t4c-QmDpA","service":"search-service","timestamp":"2025-08-17T16:16:02.371Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:02.371Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KkPxP0HSFxH867vVN_2xyw","service":"search-service","timestamp":"2025-08-17T16:16:02.372Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:02.372Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:03.000Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:04.861Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:04.863Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-DAvinxPz9kdGFAzP05ESSw","service":"search-service","timestamp":"2025-08-17T16:16:04.870Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:04.871Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-OLbVU3PbHjHaShKZezYPPw","service":"search-service","timestamp":"2025-08-17T16:16:04.872Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:04.872Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:05.372Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:06.434Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:06.436Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-d1r_8W3Trn9DO6yiV5XojQ","service":"search-service","timestamp":"2025-08-17T16:16:06.442Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:06.443Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-p4uoDXYOPustvwXMGEH7Ng","service":"search-service","timestamp":"2025-08-17T16:16:06.443Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:06.444Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:06.912Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:07.958Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:07.961Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-j6yOwfSv9iuxBZrE6G71kA","service":"search-service","timestamp":"2025-08-17T16:16:07.969Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:07.969Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-5KGjbqQGzFSkyaA92lfZNA","service":"search-service","timestamp":"2025-08-17T16:16:07.970Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:07.970Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:08.482Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:13.173Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:13.175Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-X_lhBHWV-CBDjXhdsIUSMA","service":"search-service","timestamp":"2025-08-17T16:16:13.184Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:13.184Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-G1pWRs3Svarla-Qndf-cxw","service":"search-service","timestamp":"2025-08-17T16:16:13.185Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:13.185Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:13.665Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:14.734Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:14.737Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Crwa2hr_cQgtqdmuE9L9ZQ","service":"search-service","timestamp":"2025-08-17T16:16:14.745Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:14.745Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-s5Uye1f8f7DzyUGLWDyWAQ","service":"search-service","timestamp":"2025-08-17T16:16:14.746Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:14.747Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:15.287Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:17.523Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:17.526Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ybnVOi-jIARpcTie1ftQ2Q","service":"search-service","timestamp":"2025-08-17T16:16:17.533Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:17.533Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-LTvWqexCwgaevi0IiYTkdg","service":"search-service","timestamp":"2025-08-17T16:16:17.534Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:17.534Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:18.041Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:21.693Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:21.695Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-zN7PwhTyNT_lu_SIWNnl5w","service":"search-service","timestamp":"2025-08-17T16:16:21.703Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:21.703Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-J3AWXaAFkSd8_mK7cSrGag","service":"search-service","timestamp":"2025-08-17T16:16:21.704Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:21.704Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:22.252Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:24.008Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:24.010Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-hYnt2jZSa5wSlQtppHOJSw","service":"search-service","timestamp":"2025-08-17T16:16:24.019Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:24.019Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-tCDwgI0ZGHnxl4AUUjUNOw","service":"search-service","timestamp":"2025-08-17T16:16:24.020Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:24.020Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:24.539Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:25.552Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:25.554Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-pP5Um0nyDqiCgklyEArPaA","service":"search-service","timestamp":"2025-08-17T16:16:25.561Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:25.562Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-YGtYvCvWTLqf_KD5ocztWQ","service":"search-service","timestamp":"2025-08-17T16:16:25.563Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:25.563Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:26.128Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:26.814Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:26.817Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-wZBt9KABwFfSSbI1nkJeQA","service":"search-service","timestamp":"2025-08-17T16:16:26.825Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:26.825Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-2BkWQ5NAy26aF_f7GTcKTQ","service":"search-service","timestamp":"2025-08-17T16:16:26.826Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:26.826Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:27.361Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:29.715Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:29.717Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-nxShtZ-XPUU7HEWQCD7D6g","service":"search-service","timestamp":"2025-08-17T16:16:29.723Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:29.723Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-TTICy1drM1FdpTZdR4l_Mg","service":"search-service","timestamp":"2025-08-17T16:16:29.724Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:29.724Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:30.248Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:36.854Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:36.856Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-NvCbbN4Scl5OBa1wbng6_Q","service":"search-service","timestamp":"2025-08-17T16:16:36.864Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:36.864Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-gxyeX8MrDslM5x2o70dgdw","service":"search-service","timestamp":"2025-08-17T16:16:36.865Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:36.865Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:37.397Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:38.252Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:38.254Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Gj_tQTeiFK707cD8NxsETA","service":"search-service","timestamp":"2025-08-17T16:16:38.262Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:38.263Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-r9FPEKqprg4zK0r4ee1Q6g","service":"search-service","timestamp":"2025-08-17T16:16:38.263Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:38.264Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:38.746Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:43.679Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:43.682Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-3f3rb1w7oW7fOOEcqpIB-A","service":"search-service","timestamp":"2025-08-17T16:16:43.689Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:43.689Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-r_3l5AYP5-qjMAHH9BzeaQ","service":"search-service","timestamp":"2025-08-17T16:16:43.690Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:43.691Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:44.222Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:54.372Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:54.374Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-UZFNNuDhWK3LV2qXqCc4FQ","service":"search-service","timestamp":"2025-08-17T16:16:54.381Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:54.381Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-9u82QYe7AB32PRYsG1PkzA","service":"search-service","timestamp":"2025-08-17T16:16:54.382Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:54.382Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:54.934Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:56.273Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:56.275Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-BL7KpIdgoj9k8m8Z0VZm-A","service":"search-service","timestamp":"2025-08-17T16:16:56.283Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:56.283Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-swKI9waR1RqelbODM7_LEQ","service":"search-service","timestamp":"2025-08-17T16:16:56.284Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:56.284Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:56.822Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:16:58.150Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:16:58.152Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-WkZzNFSGWiFED5q2lK3LXg","service":"search-service","timestamp":"2025-08-17T16:16:58.160Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:16:58.161Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-tW49-BMgOjXEEJFxfzvFYQ","service":"search-service","timestamp":"2025-08-17T16:16:58.161Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:16:58.162Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:16:58.693Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:00.463Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:00.465Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-cZF6gzS2SeGHumwd3hOErg","service":"search-service","timestamp":"2025-08-17T16:17:00.470Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:00.471Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-DycKdvEmSZeRxFgWeV5Lzg","service":"search-service","timestamp":"2025-08-17T16:17:00.471Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:00.472Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:01.059Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:05.043Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:05.045Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-7OQpGwdZGFLtqhXT77QobQ","service":"search-service","timestamp":"2025-08-17T16:17:05.053Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:05.053Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-23Xzy6KnGz0QkmT8o7-3EQ","service":"search-service","timestamp":"2025-08-17T16:17:05.054Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:05.055Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:05.572Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:06.837Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:06.839Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-QEDTF6WNS64_kQL46UpzoA","service":"search-service","timestamp":"2025-08-17T16:17:06.849Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:06.849Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-GU4q3D_qDu04BR360t88BQ","service":"search-service","timestamp":"2025-08-17T16:17:06.850Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:06.850Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:07.412Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:08.283Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:08.285Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-GGV3voxf-e7uazMA2WOG4Q","service":"search-service","timestamp":"2025-08-17T16:17:08.291Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:08.291Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-esNG_o27Js88ubssBFYsWg","service":"search-service","timestamp":"2025-08-17T16:17:08.292Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:08.292Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:08.833Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:10.939Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:10.941Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-XohRBTKCd2U_VH1zpvSNyQ","service":"search-service","timestamp":"2025-08-17T16:17:10.946Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:10.947Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-sPSqU2skUOPyuz4hP0ZJeQ","service":"search-service","timestamp":"2025-08-17T16:17:10.947Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:10.948Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:11.463Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:16.911Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:16.914Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-obeWh4-RglRtMyQoqXQ1HA","service":"search-service","timestamp":"2025-08-17T16:17:16.921Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:16.921Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-wckJ4ziHW283LYksqPMGAw","service":"search-service","timestamp":"2025-08-17T16:17:16.922Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:16.922Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:17.454Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:18.025Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:18.028Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-GqCFCGKh6WpJSECdeJ_u9g","service":"search-service","timestamp":"2025-08-17T16:17:18.036Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:18.036Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-rzb5KUDLjHCsE72ufLCIPw","service":"search-service","timestamp":"2025-08-17T16:17:18.037Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:18.037Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:18.548Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:20.568Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:20.570Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-p3MZkihu0RVEhs0em1Y9xg","service":"search-service","timestamp":"2025-08-17T16:17:20.576Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:20.576Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-p4wEp_01hI0sIrn-F5udEQ","service":"search-service","timestamp":"2025-08-17T16:17:20.577Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:20.578Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:21.103Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:22.229Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:22.231Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-2QxmEdwCdyKSEu-TiOlPNQ","service":"search-service","timestamp":"2025-08-17T16:17:22.238Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:22.239Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Etqc6z4R7zE-648n2_u1hA","service":"search-service","timestamp":"2025-08-17T16:17:22.239Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:22.240Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:22.742Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:26.201Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:26.203Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-JCByBAb0g6oU0VBMA8_TVQ","service":"search-service","timestamp":"2025-08-17T16:17:26.210Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:26.210Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-gpVlD9r_fw011aSfJRPUSA","service":"search-service","timestamp":"2025-08-17T16:17:26.210Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:26.211Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:26.697Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:27.746Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:27.748Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-u6K68rTm2QsYy0WdXWBsoA","service":"search-service","timestamp":"2025-08-17T16:17:27.756Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:27.757Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-bdxGQYJs1WGM2G8Y-Vongg","service":"search-service","timestamp":"2025-08-17T16:17:27.758Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:27.758Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:28.310Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:35.179Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:35.182Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-MNTMAeiOYxvRg-ClYukTZA","service":"search-service","timestamp":"2025-08-17T16:17:35.189Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:35.189Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Bx-9Jmf_Kl5EJ5a4ejdWHg","service":"search-service","timestamp":"2025-08-17T16:17:35.190Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:35.190Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:35.721Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:37.477Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:37.479Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-MvwT9JSP7hzfzRIF3_2FBg","service":"search-service","timestamp":"2025-08-17T16:17:37.485Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:37.485Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-zIcMyEMo0F_auEkMtono8w","service":"search-service","timestamp":"2025-08-17T16:17:37.486Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:37.486Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:37.989Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:43.935Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:43.937Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-z3XCOl4pyHBDK8QpCwsQYQ","service":"search-service","timestamp":"2025-08-17T16:17:43.949Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:43.949Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-oHKWECukdCldfTgBvBXNIw","service":"search-service","timestamp":"2025-08-17T16:17:43.951Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:43.951Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:44.425Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:48.650Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:48.653Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-2undAXih_3zA0fEbwZ7u-Q","service":"search-service","timestamp":"2025-08-17T16:17:48.661Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:48.661Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-NRBTl7VXDQAYdqdc8ctKRA","service":"search-service","timestamp":"2025-08-17T16:17:48.662Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:48.662Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:49.142Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:17:53.646Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:17:53.649Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-p_gHnUf16WAtM7Lh0BQGOQ","service":"search-service","timestamp":"2025-08-17T16:17:53.655Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:17:53.655Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-D_4PXYnjR2ng7slqTDpsjw","service":"search-service","timestamp":"2025-08-17T16:17:53.656Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:17:53.656Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:17:54.198Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:07.214Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:07.216Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-m2Gl68uBIvY1nMxe_jj06w","service":"search-service","timestamp":"2025-08-17T16:20:07.224Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:07.225Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-FVdbyaLoTjzo5Ly0D1raxA","service":"search-service","timestamp":"2025-08-17T16:20:07.226Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:07.226Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:07.917Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:10.028Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:10.030Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-dN2D_IWWT0TiqRieKFRiLQ","service":"search-service","timestamp":"2025-08-17T16:20:10.037Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:10.037Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-inYMvFJoDvp_64KsAkuNmQ","service":"search-service","timestamp":"2025-08-17T16:20:10.038Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:10.038Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:10.565Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:18.183Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:18.185Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-WeQoPFrq1exCVHEySoDdHA","service":"search-service","timestamp":"2025-08-17T16:20:18.193Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:18.193Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-6N21cNuMZkRUZNEuh9o_gQ","service":"search-service","timestamp":"2025-08-17T16:20:18.194Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:18.194Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:18.736Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:21.176Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:21.179Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-kt-U2rnxvhDgDfLCgIXX2A","service":"search-service","timestamp":"2025-08-17T16:20:21.186Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:21.187Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-3bCu4uILxW8G9xY9ETEhaQ","service":"search-service","timestamp":"2025-08-17T16:20:21.187Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:21.188Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:21.755Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:23.216Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:23.218Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-VSQRnAQOCLp1DFKTTzPKhg","service":"search-service","timestamp":"2025-08-17T16:20:23.225Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:23.226Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-2kdRExH5Gnex44CvH4NXSA","service":"search-service","timestamp":"2025-08-17T16:20:23.226Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:23.226Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:23.795Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:31.915Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:31.917Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-g9X2w9dNQhx82rGB2R5wMQ","service":"search-service","timestamp":"2025-08-17T16:20:31.922Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:31.922Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-VpkZBokew8FHl38qaVMSSA","service":"search-service","timestamp":"2025-08-17T16:20:31.923Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:31.923Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:32.457Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:33.312Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:33.314Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-JSw8erCFsUc-sEVzG6BxHA","service":"search-service","timestamp":"2025-08-17T16:20:33.322Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:33.322Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-TH5q-WFHfwwnICllZsZRHg","service":"search-service","timestamp":"2025-08-17T16:20:33.323Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:33.323Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:33.923Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:34.934Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:34.936Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen--RF-b3mKAP95loL7-UyEpg","service":"search-service","timestamp":"2025-08-17T16:20:34.946Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:34.947Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-g-0P9RmrIjCplKZ3P8FyoA","service":"search-service","timestamp":"2025-08-17T16:20:34.948Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:34.948Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:35.431Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:36.877Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:36.880Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-rr1oimSR5KVQziId3sZHbQ","service":"search-service","timestamp":"2025-08-17T16:20:36.885Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:36.886Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-1YAKg2-qEL1RA4lTJz2HcA","service":"search-service","timestamp":"2025-08-17T16:20:36.886Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:36.887Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:37.388Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:42.236Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:42.238Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KVmvrRVn2B1FGn05k6kR9A","service":"search-service","timestamp":"2025-08-17T16:20:42.247Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:42.247Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-fc5YsUk4VEqIDKpYI-L5Og","service":"search-service","timestamp":"2025-08-17T16:20:42.248Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:42.249Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:42.778Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:45.390Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:45.392Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-I6ws5XuPbHgwemIpqzx65w","service":"search-service","timestamp":"2025-08-17T16:20:45.403Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:45.403Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-mbYpkrbdu05-Hbny7BMORQ","service":"search-service","timestamp":"2025-08-17T16:20:45.404Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:45.405Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:45.915Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:53.468Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:53.470Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Hlm5Ag_DJkqNUoeuO5fwtg","service":"search-service","timestamp":"2025-08-17T16:20:53.478Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:53.478Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-M7T_pGPVyEp7QzK9X8Jj1A","service":"search-service","timestamp":"2025-08-17T16:20:53.480Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:53.481Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:54.036Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:54.986Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:54.989Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KAi8TN5XSnjkwJdN7HnMBA","service":"search-service","timestamp":"2025-08-17T16:20:55.001Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:55.001Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-69tbhFyxuuU-BqHE9iFkgA","service":"search-service","timestamp":"2025-08-17T16:20:55.002Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:55.002Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:55.572Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:20:58.200Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:20:58.203Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-kUkuBxL3GvcD_t2oYpinIg","service":"search-service","timestamp":"2025-08-17T16:20:58.208Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:20:58.208Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-UgKmhbiZeHeROrojHxio_w","service":"search-service","timestamp":"2025-08-17T16:20:58.210Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:20:58.210Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:20:58.805Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:21:04.380Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:21:04.382Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-oOGR_MWkEZzw8b1wMqleig","service":"search-service","timestamp":"2025-08-17T16:21:04.391Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:21:04.391Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Eq4aIHgSPzL64bXvuzf_qg","service":"search-service","timestamp":"2025-08-17T16:21:04.392Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:21:04.392Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:21:04.933Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:21:10.612Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:21:10.614Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen--IbunDzDkKNz-sVil-zVNQ","service":"search-service","timestamp":"2025-08-17T16:21:10.620Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:21:10.620Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-HcI6dmYZcOZdTfumRD0wjQ","service":"search-service","timestamp":"2025-08-17T16:21:10.621Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:21:10.621Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:21:11.147Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:21:20.249Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:21:20.251Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-P9DRK48gZm0gH5sm_knNzA","service":"search-service","timestamp":"2025-08-17T16:21:20.257Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:21:20.257Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-dVGC9U59EL0XUcd7-UM1_w","service":"search-service","timestamp":"2025-08-17T16:21:20.258Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:21:20.258Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:21:20.791Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:21:24.804Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:21:24.807Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-bFkiZYUj4UmPYwyj14mymA","service":"search-service","timestamp":"2025-08-17T16:21:24.812Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:21:24.812Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-CLnfPJYPrXDjVgh5P_8mLg","service":"search-service","timestamp":"2025-08-17T16:21:24.813Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:21:24.813Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:21:25.302Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:21:34.757Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:21:34.760Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-EQ7VEpnGQGMGiIG61w4Q4g","service":"search-service","timestamp":"2025-08-17T16:21:34.765Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:21:34.765Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KGBNvPM54aX8jFIKsX_RGw","service":"search-service","timestamp":"2025-08-17T16:21:34.766Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:21:34.766Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:21:35.277Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:23:17.298Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:23:17.298Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:23:17.588Z"}
+{"level":"error","message":"Error in searchPostController: req.invalidateSearchCache is not a function","service":"search-service","stack":"TypeError: req.invalidateSearchCache is not a function\n    at searchPostController (/Users/shivaprasadtiwari/Desktop/microservice/search-service/src/controllers/search-controller.js:32:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2025-08-17T16:23:17.653Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:29:59.351Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:29:59.357Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-HvO8wJnm0UYgI6zE6Hf3Sw","service":"search-service","timestamp":"2025-08-17T16:29:59.365Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:29:59.365Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-3UoSo7-X9eOFlGvetG_P5g","service":"search-service","timestamp":"2025-08-17T16:29:59.366Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:29:59.367Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:29:59.888Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:30:14.360Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:30:14.360Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:30:14.645Z"}
+{"level":"error","message":"Error in searchPostController: req.invalidateSearchCache is not a function","service":"search-service","stack":"TypeError: req.invalidateSearchCache is not a function\n    at searchPostController (/Users/shivaprasadtiwari/Desktop/microservice/search-service/src/controllers/search-controller.js:32:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2025-08-17T16:30:14.715Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:30:57.610Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:30:57.613Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-aFlEhUWDdT6zG0W3srz4rA","service":"search-service","timestamp":"2025-08-17T16:30:57.622Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:30:57.622Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-39vHUgGFzy0DpddC-O4Vrg","service":"search-service","timestamp":"2025-08-17T16:30:57.623Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:30:57.624Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:30:58.113Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:00.977Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:00.980Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-3syFZmOmhoc4s3qpO7GdFg","service":"search-service","timestamp":"2025-08-17T16:31:00.986Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:00.986Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ZrwCxzsGRl7a8qIp4kOOPQ","service":"search-service","timestamp":"2025-08-17T16:31:00.987Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:00.987Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:31:01.469Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:14.917Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:14.920Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-B8eCbhbahBeqsJtgI-zpGA","service":"search-service","timestamp":"2025-08-17T16:31:14.926Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:14.927Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-RszDCQM_X_hs4oLvOcXVoA","service":"search-service","timestamp":"2025-08-17T16:31:14.928Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:14.929Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:31:15.441Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:18.524Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:18.526Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-y4LCMBngBqIev1jZG6E7WA","service":"search-service","timestamp":"2025-08-17T16:31:18.531Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:18.532Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-QSazBcBL3nb-hWOBsro1oA","service":"search-service","timestamp":"2025-08-17T16:31:18.532Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:18.533Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:31:19.022Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:22.523Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:22.525Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-nTf_zQ3NeNTFP3X6CpuKOg","service":"search-service","timestamp":"2025-08-17T16:31:22.533Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:22.533Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-oYR6LED_Lx7vVEIBHBL3oA","service":"search-service","timestamp":"2025-08-17T16:31:22.534Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:22.534Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:31:23.024Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:25.496Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:25.499Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-kQiFzwSQTdfSv6UUTDcfHQ","service":"search-service","timestamp":"2025-08-17T16:31:25.505Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:25.505Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-nvB0CEMXslmnCO_531AilA","service":"search-service","timestamp":"2025-08-17T16:31:25.506Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:25.506Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:31:25.999Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:28.616Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:28.618Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-a8D3TF4dFG2tqTzJjxZgpg","service":"search-service","timestamp":"2025-08-17T16:31:28.627Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:28.627Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-LuK27E5d0akI2xZzsIWxzQ","service":"search-service","timestamp":"2025-08-17T16:31:28.628Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:28.629Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:28.992Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:28.994Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-xUGmVtamb5PlwK1rBh7vAw","service":"search-service","timestamp":"2025-08-17T16:31:29.000Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:29.000Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ZRfXkr41tvNpSV55uruAiA","service":"search-service","timestamp":"2025-08-17T16:31:29.001Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:29.001Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:31:29.481Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:31:34.186Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:31:34.189Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KkjxcnHxfOELATh-nia0MQ","service":"search-service","timestamp":"2025-08-17T16:31:34.196Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:31:34.196Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-lEEkC1TXmdczUGKT30_A1g","service":"search-service","timestamp":"2025-08-17T16:31:34.197Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:31:34.197Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:31:34.662Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:32:00.174Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:32:00.176Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-5WgELpntYOc9wtYV22jDXQ","service":"search-service","timestamp":"2025-08-17T16:32:00.182Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:32:00.183Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-l3KtU4meLAYB41h5qVnhpg","service":"search-service","timestamp":"2025-08-17T16:32:00.183Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:32:00.184Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:32:00.718Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:32:11.643Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:32:11.646Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-BjTMVuR2c90El_Xn59lTtA","service":"search-service","timestamp":"2025-08-17T16:32:11.652Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:32:11.652Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-HOvF4V7ZbB5nTXAjqgkyAQ","service":"search-service","timestamp":"2025-08-17T16:32:11.653Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:32:11.653Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:32:12.139Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:32:18.033Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:32:18.035Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-gKcsYxgdDWFeZZxiy_kcXA","service":"search-service","timestamp":"2025-08-17T16:32:18.042Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:32:18.042Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-k-i2YHuFucWbeXDrs0NLnw","service":"search-service","timestamp":"2025-08-17T16:32:18.043Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:32:18.043Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:32:18.517Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:32:32.345Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:32:32.347Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-UCyVhUak6up0dRBN-9Qy1g","service":"search-service","timestamp":"2025-08-17T16:32:32.353Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:32:32.353Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-6rZA1dBVEzs5gf69iuCcIQ","service":"search-service","timestamp":"2025-08-17T16:32:32.354Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:32:32.354Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:32:32.835Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:32:33.192Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:32:33.195Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ZrrYNaIFEBuVsxsNhejMnA","service":"search-service","timestamp":"2025-08-17T16:32:33.201Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:32:33.202Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-NwuPc9kjMUaxt0wziq254w","service":"search-service","timestamp":"2025-08-17T16:32:33.202Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:32:33.203Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:32:33.676Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:32:36.850Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:32:36.852Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-lbJ9LQCiJ9DQsOs8KpCuYQ","service":"search-service","timestamp":"2025-08-17T16:32:36.857Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:32:36.857Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-JZ60C23srm1BgKl4Kbsrtg","service":"search-service","timestamp":"2025-08-17T16:32:36.858Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:32:36.858Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:32:37.411Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:32:37.414Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Fnocg_H2RwICgkNhH8oqxA","service":"search-service","timestamp":"2025-08-17T16:32:37.419Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:32:37.420Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-zzglPhPnJsKr9Tj2ak6FtA","service":"search-service","timestamp":"2025-08-17T16:32:37.421Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:32:37.421Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:32:37.891Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:33:03.888Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:33:03.891Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-7wnlRkdcCzFOgqZJUydGRA","service":"search-service","timestamp":"2025-08-17T16:33:03.897Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:33:03.897Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-OV5AnIUHYgXcN7haAZsRiQ","service":"search-service","timestamp":"2025-08-17T16:33:03.899Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:33:03.899Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:33:04.409Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:10.074Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:10.074Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:10.365Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:14.444Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:14.444Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:14.729Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:15.981Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:15.981Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:16.262Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:17.457Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:17.457Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:17.738Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:18.910Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:18.910Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:19.192Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:20.208Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:20.208Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:20.485Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:21.519Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:21.519Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:21.804Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:22.949Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:22.950Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:23.229Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:24.450Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:24.451Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:24.729Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:26.013Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:26.013Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:26.295Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:29.110Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:29.110Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:29.391Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:30.716Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:30.716Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:30.996Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:32.268Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:32.269Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:32.550Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=fifth%20","service":"search-service","timestamp":"2025-08-17T16:33:34.082Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:33:34.082Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:33:34.362Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-17T16:34:56.770Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-17T16:34:56.773Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-DB6nvPrZFKrJsGAMXpb2zA","service":"search-service","timestamp":"2025-08-17T16:34:56.781Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-17T16:34:56.781Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-IwhXLfCZDVQoyhHct8_4TA","service":"search-service","timestamp":"2025-08-17T16:34:56.782Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-17T16:34:56.782Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-17T16:34:57.270Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=second%20","service":"search-service","timestamp":"2025-08-17T16:35:46.386Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:35:46.387Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:35:46.681Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=second%20","service":"search-service","timestamp":"2025-08-17T16:35:48.368Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:35:48.368Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:35:48.655Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=second%20","service":"search-service","timestamp":"2025-08-17T16:35:50.094Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:35:50.094Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:35:50.376Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=second%20","service":"search-service","timestamp":"2025-08-17T16:35:51.678Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:35:51.678Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:35:51.957Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=second%20","service":"search-service","timestamp":"2025-08-17T16:35:53.228Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:35:53.228Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:35:53.508Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=second%20","service":"search-service","timestamp":"2025-08-17T16:35:54.706Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:35:54.706Z"}
+{"level":"info","message":"Search endpoint hit !","service":"search-service","timestamp":"2025-08-17T16:35:54.986Z"}
+{"level":"info","message":"Received GET request for /api/search/posts?query=first%20","service":"search-service","timestamp":"2025-08-17T16:36:01.377Z"}
+{"level":"info","message":"Request body :{}","service":"search-service","timestamp":"2025-08-17T16:36:01.377Z"}
+{"level":"warn","message":"Too many requests from ::1","service":"search-service","timestamp":"2025-08-17T16:36:01.656Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:08:36.715Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:08:36.718Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-P7WkKF9iwEJqp1I_LaOxGg","service":"search-service","timestamp":"2025-08-18T04:08:36.728Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:08:36.728Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-jpLhZDB33L4EnQSH19RSeQ","service":"search-service","timestamp":"2025-08-18T04:08:36.730Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:08:36.730Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:08:37.522Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:11:13.734Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:11:13.737Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-EUkoAOLiEKn8csIHSVhkXQ","service":"search-service","timestamp":"2025-08-18T04:11:13.749Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:11:13.750Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-XiRyPJYrO6IOedj0s1IQbQ","service":"search-service","timestamp":"2025-08-18T04:11:13.751Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:11:13.751Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:11:14.403Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:11:28.853Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:11:28.857Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-NVwO3ET0ezxJE7bPQXQKCA","service":"search-service","timestamp":"2025-08-18T04:11:28.869Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:11:28.870Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-WzatpyGis12FbpiiUr3AGQ","service":"search-service","timestamp":"2025-08-18T04:11:28.871Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:11:28.871Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:11:29.514Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:12:03.088Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:12:03.091Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-cqzXW1VUzAEkhrToPOCLWw","service":"search-service","timestamp":"2025-08-18T04:12:03.100Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:12:03.100Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-BW3u2VpuCW1APICfzutS2w","service":"search-service","timestamp":"2025-08-18T04:12:03.102Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:12:03.102Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:12:03.639Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:12:09.239Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:12:09.243Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-xjoEdJBJXHbBDYVMZ2U_hQ","service":"search-service","timestamp":"2025-08-18T04:12:09.250Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:12:09.250Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-8GrNtWoBHw1xnmJbX4gZZg","service":"search-service","timestamp":"2025-08-18T04:12:09.252Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:12:09.252Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:12:10.186Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:12:10.189Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-RY0o92nMjdCg3IeUSVhQ2Q","service":"search-service","timestamp":"2025-08-18T04:12:10.200Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:12:10.200Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-u1SihpfbmUoBi6Dt2jiibw","service":"search-service","timestamp":"2025-08-18T04:12:10.201Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:12:10.201Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:12:10.808Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:12:48.208Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:12:48.212Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-YcqGZnXa_DJwDvN8V-Ox8g","service":"search-service","timestamp":"2025-08-18T04:12:48.217Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:12:48.217Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-Eit9_bs2dvbahZClpOLjVA","service":"search-service","timestamp":"2025-08-18T04:12:48.218Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:12:48.219Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:12:49.228Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:13:11.160Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:13:11.163Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-KWt7ydAW-Qm20mVg50v4Pw","service":"search-service","timestamp":"2025-08-18T04:13:11.172Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:13:11.172Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-NQWWDOxgo5dIsXQEhQ-sjw","service":"search-service","timestamp":"2025-08-18T04:13:11.174Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:13:11.174Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:13:11.754Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T04:13:21.392Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T04:13:21.395Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-2EQBC4L7JBX-vPUKhe9RUQ","service":"search-service","timestamp":"2025-08-18T04:13:21.404Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T04:13:21.405Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-4NV5FaCeguSX6a_2y97l4A","service":"search-service","timestamp":"2025-08-18T04:13:21.406Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T04:13:21.407Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T04:13:21.984Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T05:21:32.582Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T05:21:32.585Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-BOXJm2ALB3wuiuZRNwyW0g","service":"search-service","timestamp":"2025-08-18T05:21:32.594Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T05:21:32.595Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-v-ZFKmvlyIsIR34ELF59Xg","service":"search-service","timestamp":"2025-08-18T05:21:32.596Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T05:21:32.597Z"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1106580662,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1106580585,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1106580476,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1106580662,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1106580585,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1106580476,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"search-service","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1165:11)\n    at NativeConnection.openUri (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1096:11)","timestamp":"2025-08-18T05:22:02.585Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T05:26:57.851Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T05:26:57.854Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-UNcds_Z4a5xmEdyVR4Pixg","service":"search-service","timestamp":"2025-08-18T05:26:57.863Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T05:26:57.864Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-ZQvZt4wBUPVklHxuv_1prQ","service":"search-service","timestamp":"2025-08-18T05:26:57.865Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T05:26:57.865Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T05:26:59.119Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T06:48:16.571Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T06:48:16.574Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-5sLSGMJ9E26waea9HuFBbQ","service":"search-service","timestamp":"2025-08-18T06:48:16.582Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T06:48:16.582Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-hlWbr_4IJbalbl7-nHoQOQ","service":"search-service","timestamp":"2025-08-18T06:48:16.583Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T06:48:16.584Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T06:48:17.179Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T08:15:30.117Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T08:15:30.121Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-J8TS4D_smWeyOW73LGXzeg","service":"search-service","timestamp":"2025-08-18T08:15:30.129Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T08:15:30.130Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-81TlxIKsAgqVHoMTJoeqgA","service":"search-service","timestamp":"2025-08-18T08:15:30.131Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T08:15:30.131Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T08:15:30.704Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T11:21:25.322Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T11:21:25.324Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-AYjU2DkUGHmArloHQj_llw","service":"search-service","timestamp":"2025-08-18T11:21:25.332Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T11:21:25.332Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-mBmM2y_gGF0RlS8gZZaoDw","service":"search-service","timestamp":"2025-08-18T11:21:25.333Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T11:21:25.334Z"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1128173609,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1128173606,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1128173685,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1128173609,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1128173606,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1128173685,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"search-service","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1165:11)\n    at NativeConnection.openUri (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1096:11)","timestamp":"2025-08-18T11:21:55.295Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T11:23:35.620Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T11:23:35.622Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-nRNjHMLnMB0J_Z7XftMUiw","service":"search-service","timestamp":"2025-08-18T11:23:35.629Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T11:23:35.629Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-9IeYwCCYaypfTeatmxz_2A","service":"search-service","timestamp":"2025-08-18T11:23:35.630Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T11:23:35.630Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T11:23:36.237Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T11:38:08.634Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T11:38:08.636Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-9VlnWfYaso__xVvpc4XWqg","service":"search-service","timestamp":"2025-08-18T11:38:08.644Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T11:38:08.644Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-RGEh307Nin0G7uNmYUx61w","service":"search-service","timestamp":"2025-08-18T11:38:08.645Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T11:38:08.645Z"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1129177005,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1129176999,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1129177005,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"errorLabelSet":{},"level":"error","message":"Error connecting to MongoDB: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-00.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1129177005,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-01.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1129176999,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"},"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017":{"$clusterTime":null,"address":"ac-pkertwh-shard-00-02.lhimgb0.mongodb.net:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":1129177005,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":"atlas-ke8iqd-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"search-service","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1165:11)\n    at NativeConnection.openUri (/Users/shivaprasadtiwari/Desktop/microservice/search-service/node_modules/mongoose/lib/connection.js:1096:11)","timestamp":"2025-08-18T11:38:38.604Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T11:40:02.354Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T11:40:02.356Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-jIOKTxXZwrv24rKyFJpyCA","service":"search-service","timestamp":"2025-08-18T11:40:02.365Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T11:40:02.365Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-29k7cPk4TLCKN65l_iIdMg","service":"search-service","timestamp":"2025-08-18T11:40:02.366Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T11:40:02.366Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T11:40:25.028Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T12:22:10.742Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T12:22:10.745Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-yK7ZntHGjTegkjF5NHWHxA","service":"search-service","timestamp":"2025-08-18T12:22:10.753Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T12:22:10.753Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-h2JMZqYVLs7zsWd_WP_LMg","service":"search-service","timestamp":"2025-08-18T12:22:10.754Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T12:22:10.754Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T12:22:11.229Z"}
+{"level":"info","message":"Connected to RabbitMQ","service":"search-service","timestamp":"2025-08-18T15:23:51.583Z"}
+{"level":"info","message":"Search service is running on http://localhost:3004","service":"search-service","timestamp":"2025-08-18T15:23:51.588Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-5qMg3_2a_OUDVUlCSG73Hg","service":"search-service","timestamp":"2025-08-18T15:23:51.596Z"}
+{"level":"info","message":"Subscribed to event:post.created","service":"search-service","timestamp":"2025-08-18T15:23:51.596Z"}
+{"level":"info","message":"Waiting for messages in queue:amq.gen-O2bItIC7cEaDD4MGohyKBA","service":"search-service","timestamp":"2025-08-18T15:23:51.598Z"}
+{"level":"info","message":"Subscribed to event:post.deleted","service":"search-service","timestamp":"2025-08-18T15:23:51.598Z"}
+{"level":"info","message":"Connected to MongoDB","service":"search-service","timestamp":"2025-08-18T15:23:52.127Z"}
